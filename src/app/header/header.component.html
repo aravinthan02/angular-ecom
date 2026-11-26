@@ -1,0 +1,25 @@
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <div class="container-fluid">
+      
+      <a class="navbar-brand text-danger" routerLink="/home">CartNova</a>
+      
+      <div class="d-flex align-items-center order-md-2">
+        <a routerLink="/cart" class="nav-link active me-3" style="text-decoration: none;">
+          <span style="font-size: 1.3rem;">🛒</span> 
+          <span class="badge bg-danger">{{cartCount}}</span>
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-md-1" id="navbarCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          </ul>
+      </div>
+
+    </div>
+  </nav>
+</header>

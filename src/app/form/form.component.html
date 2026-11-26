@@ -1,0 +1,48 @@
+
+
+<app-navbar></app-navbar><br><br><br><br>
+
+<div class="form-container">
+  
+  <button class="back-btn" routerLink="/project">← Back</button>
+
+  <h2>Registration Form</h2>
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+    <input type="text" placeholder="Name" formControlName="name">
+    <div class="error">{{ showError('name','Name must be at least 3 characters') }}</div>
+
+    <input type="number" placeholder="Age" formControlName="age">
+    <div class="error">{{ showError('age','Age must be 18 or above') }}</div>
+
+    <input type="email" placeholder="Email" formControlName="email">
+    <div class="error">{{ showError('email','Enter a valid email') }}</div>
+
+    <input type="text" placeholder="Mobile Number" formControlName="mobile">
+    <div class="error">{{ showError('mobile','Enter a valid 10-digit mobile number') }}</div>
+
+    <input type="text" placeholder="City" formControlName="city">
+    <div class="error">{{ showError('city','City is required') }}</div>
+
+    <div class="gender">
+      <label><input type="radio" value="Male" formControlName="gender"> Male</label>
+      <label><input type="radio" value="Female" formControlName="gender"> Female</label>
+    </div>
+    <div class="error">{{ showError('gender','Select gender') }}</div>
+
+    <input type="password" placeholder="Password" formControlName="password">
+    <div class="error">{{ showError('password','Password must be at least 6 characters') }}</div>
+
+    <input type="password" placeholder="Confirm Password" formControlName="confirmPassword">
+    <div class="error" *ngIf="form.errors?.['mismatch'] && form.get('confirmPassword')?.touched">
+      Passwords do not match
+    </div>
+
+    <label class="terms">
+      <input type="checkbox" formControlName="terms"> I agree to Terms & Conditions
+    </label>
+    <div class="error">{{ showError('terms','You must accept Terms & Conditions') }}</div>
+
+    <button type="submit">Submit</button>
+  </form>
+</div>

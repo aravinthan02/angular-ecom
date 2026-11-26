@@ -1,0 +1,30 @@
+<app-header></app-header>
+<div class="products-wrapper">
+  <button class="back-btn" routerLink="/project">← Back</button>
+
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-sm-6 col-md-4 mb-4 d-flex align-items-stretch" *ngFor="let item of productList">
+        <div class="card h-100">
+          <img [src]="item.image" class="card-img-top product-img" [alt]="item.title">
+
+          <div class="card-body d-flex flex-column">
+            <h5 class="product-title">{{ item.title }}</h5>
+            <p class="product-category">{{ item.category }}</p>
+            <p class="product-description">{{ item.description }}</p>
+            <p class="product-price">$ {{ item.price }}</p>
+
+            <div class="product-rating">
+              ⭐ {{ item.rating.rate }} 
+              <span class="text-muted">({{ item.rating.count }} reviews)</span>
+            </div>
+
+            <button class="btn btn-primary w-100 mt-auto" (click)="addToCart(item)">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

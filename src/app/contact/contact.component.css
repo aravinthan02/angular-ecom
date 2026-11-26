@@ -1,0 +1,159 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0281ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: #ecf3ed;
+  color: #1a1a2e;
+}
+
+.contact {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 2rem 1.5rem 2.5rem;
+  background-color: #f1f5f9;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.contact-title {
+  color: #1a1a2e;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  max-width: 600px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 1.5rem;
+  border: none;
+  border-left: 3px solid #2563eb;
+  border-radius: 8px;
+  background-color: #ffffff;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: none;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #1a1a2e;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 500;
+}
+
+.input-name {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: #475569;
+}
+
+label input, 
+label textarea {
+  background-color: #f1f5f9;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  color: #1a1a2e;
+  border: 1px solid #e2e8f0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  transition: all 0.3s ease;
+}
+
+label input:focus,
+label textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+label textarea {
+  max-width: 100%;
+  max-height: 200px;
+  min-width: 100%;
+  min-height: 120px;
+  resize: vertical;
+}
+
+.send-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1.375rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.g {
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: #1a1a2e;
+  text-shadow: none;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 1.75rem 1.25rem 2rem;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-form {
+    padding: 1.5rem;
+    max-width: 100%;
+  }
+
+  .contact-title {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    padding: 1.5rem 1rem 1.75rem;
+  }
+
+  .contact-form {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+}

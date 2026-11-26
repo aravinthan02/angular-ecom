@@ -1,0 +1,59 @@
+<nav class="navbar" [class.shrink]="isShrunk" [class.scrolled]="isScrolled">
+  <div class="navbar-container">
+   
+    <!-- Desktop Navigation -->
+    <div class="navbar-menu" [class.mobile-open]="isMobileMenuOpen">
+      <a 
+        routerLink="/home" 
+        class="nav-link"
+        routerLinkActive="active"
+        [class.underline-animation]="true"
+        (click)="closeMobileMenu()">
+        Home
+      </a>
+      <a 
+        routerLink="/education" 
+        class="nav-link"
+        routerLinkActive="active"
+        [class.underline-animation]="true"
+        (click)="closeMobileMenu()">
+        About
+      </a>
+      <a 
+        routerLink="/skills" 
+        class="nav-link"
+        routerLinkActive="active"
+        [class.underline-animation]="true"
+        (click)="closeMobileMenu()">
+        Skills
+      </a>
+      <a 
+        routerLink="/project" 
+        class="nav-link"
+        routerLinkActive="active"
+        [class.underline-animation]="true"
+        (click)="closeMobileMenu()">
+        Projects
+      </a>
+      <a 
+        routerLink="/contact" 
+        class="nav-link"
+        routerLinkActive="active"
+        [class.underline-animation]="true"
+        (click)="closeMobileMenu()">
+        Contact
+      </a>
+    </div>
+
+    <!-- Hamburger Menu -->
+    <button 
+      class="hamburger" 
+      [class.active]="isMobileMenuOpen"
+      (click)="toggleMobileMenu()"
+      aria-label="Toggle mobile menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>

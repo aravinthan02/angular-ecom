@@ -1,0 +1,44 @@
+<div class="confirmation-box">
+  <h2 class="confirmation-title">✅ Order Confirmation</h2>
+  <p class="confirmation-subtitle">Your payment has been confirmed.</p>
+
+  <div class="customer-details">
+    <h5>Customer Details</h5>
+    <p><strong>Name:</strong> {{ customerName }}</p>
+    <p><strong>Email:</strong> {{ customerEmail }}</p>
+    <p><strong>Address:</strong> {{ customerAddress }}</p>
+    <p><strong>Payment:</strong> {{ paymentMethod }}</p>
+  </div>
+
+  <div class="order-summary">
+    <h5>Order Summary</h5>
+    <table class="table order-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of orderItems">
+          <td>{{ item.title }}</td>
+          <td>${{ item.price }}</td>
+          <td>{{ item.quantity ?? 1 }}</td>
+          <td>$ {{ (item.quantity ?? 1) * item.price }}</td>
+        </tr>
+      </tbody>
+    </table>
+    <h4 class="grand-total">Grand Total: $ {{ totalPrice | number:'1.2-2' }}</h4>
+  </div>
+
+  <div class="confirmation-actions">
+    <button class="btn-back" [routerLink]="['/products']">
+      🔙 Add More Products
+    </button>
+    <button class="btn-confirm" [routerLink]="['/home']">
+      Go to Home
+    </button>
+  </div>
+</div>

@@ -1,0 +1,151 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0281ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: #ecf3ed;
+  color: #1a1a2e;
+}
+
+.app-bg {
+  align-items: center;
+  display: flex;
+justify-content: center;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.row::before {
+  content: "Projects";
+  flex: 0 0 100%;
+  width: 100%;
+  text-align: center;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a2e;
+  margin-bottom: 2rem;
+}
+
+.box {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 20px;
+  background-color: #ffffff;
+  transition: 0.5s;
+  border-radius: 8px;
+  overflow: hidden;
+  border-left: 3px solid #2563eb;
+  box-shadow: none;
+}
+
+.box:hover {
+  height: 400px;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.2);
+}
+
+.imgBx {
+  position: absolute;
+  inset: 0;
+  padding: 10px;
+}
+
+.imgBx img {
+  width: 100%;
+  border-radius: 6px;
+  opacity: 0.8;
+  transition: 0.5s;
+}
+
+.box:hover .imgBx img {
+  opacity: 1;
+}
+
+.content {
+  position: absolute;
+  bottom: 15px;
+  left: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  border-radius: 8px;
+  opacity: 1;
+}
+
+.content p {
+  font-size: 14px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #475569;
+  text-align: center;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.content a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1.375rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #2563eb;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  color: #2563eb;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  opacity: 0;
+}
+
+.box:hover .content a {
+  opacity: 1;
+}
+
+.content a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .app-bg {
+    padding: 1.75rem 1.25rem 2rem;
+  }
+
+  .row {
+    padding: 40px 16px;
+  }
+
+  .box {
+    width: 100%;
+    max-width: none;
+    margin: 20px 0;
+  }
+}

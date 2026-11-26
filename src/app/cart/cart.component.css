@@ -1,0 +1,87 @@
+
+
+/* Title */
+.cart-title {
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+/* Table images */
+table img {
+  border-radius: 5px;
+}
+
+/* Footer layout */
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* Total */
+.cart-total {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+/* Back Button */
+.btn-back {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  transform: translateX(-5px) scale(1.05);
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.btn-back:active {
+  transform: scale(0.95);
+}
+
+/* Checkout Button */
+.checkout-btn {
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.checkout-btn:active {
+  transform: scale(0.95);
+}
+
+
+.body
+{
+ background: linear-gradient(135deg,#fdfbfb,#ebedee); 
+
+min-height: 100vh;
+
+}
+ .container{
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+} 
