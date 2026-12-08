@@ -1,0 +1,33 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+    <input type="text" formControlName="name" placeholder="name">
+    <small *ngIf="showError('name')">Name is Required</small>
+
+
+        <input type="email" formControlName="email" placeholder="email">
+    <small *ngIf="showError('email')">email is Required</small>
+
+
+    
+        <input type="password" formControlName="password" placeholder="password">
+    <small *ngIf="showError('password')">password is Required</small>
+
+
+
+        <input type="password" formControlName="confirmPassword" placeholder="Confirm Password">
+    <small *ngIf="showError('confirmPassword')">confirmPassword is Required</small>
+    <small *ngIf="form.errors?.['mismatch'] && form.get('confirmPassword')?.touched">do not match</small>
+
+    <button type="submit">Submit</button>
+
+
+    
+
+
+
+
+
+
+
+
+</form>

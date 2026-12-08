@@ -6,12 +6,13 @@ import { EducationComponent } from './education/education.component';
 import { SkillsComponent } from './skills/skills.component';
 import { ContactComponent } from './contact/contact.component';
 import { CheckoutComponent } from './checkout/checkout.component';
-import { NavbarComponent } from './navbar/navbar.component';
 import { ProjectComponent } from './project/project.component';
 import { HomeComponent } from './home/home.component';
 import { FormComponent } from './form/form.component';
 import { ConfirmationComponent } from './confirmation/confirmation.component';
-import { HeaderComponent } from './header/header.component';
+import { cartNotEmptyGuard } from './cart-not-empty.guard';
+import { CrudComponent } from './crud/crud.component';
+import { checkoutCompletedGuard } from './checkout-completed.guard';
 
 
 const routes: Routes = [
@@ -21,13 +22,13 @@ const routes: Routes = [
   {path:'education',component:EducationComponent},
   {path:'skills',component:SkillsComponent},
   {path:'contact',component:ContactComponent},
-  {path:'checkout',component:CheckoutComponent},
-  // {path:'navbar',component:NavbarComponent},
+  {path:'checkout',component:CheckoutComponent,canActivate:[cartNotEmptyGuard]},
   {path:'project',component:ProjectComponent},
   {path:'home',component:HomeComponent},
   {path:'form',component:FormComponent},
-  {path:'confirmation',component:ConfirmationComponent},
-  // {path:'header',component:HeaderComponent},
+  {path:'confirmation',component:ConfirmationComponent,canActivate:[checkoutCompletedGuard]},
+  {path:'crud',component:CrudComponent},
+
 
 ];
 

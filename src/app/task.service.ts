@@ -1,17 +1,19 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
+import { Product } from './models/product';
+import { environment } from 'src/environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class TaskService {
+constructor( private http:HttpClient){
 
-  private apiUrl ='https://fakestoreapi.com/products'
+}
 
-  constructor(private http:HttpClient) { }
-
-  getUsers():Observable<any[]>{
-    return this.http.get<any[]>(this.apiUrl)
+  getProducts(){
+    return this.http.get<Product[]>('/assets/products.json' )
   }
 }
+ 

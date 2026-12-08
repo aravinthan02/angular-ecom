@@ -14,6 +14,9 @@ export class ProductsComponent implements OnInit,OnDestroy {
 
   productList: Product[] = [];
 private productsSub?:Subscription;
+displayedProducts:Product[]=[];
+searchTerm = '';
+sortBy = '';
   constructor(
     private productService: ProductService,
     private cartService: CartService,
@@ -24,15 +27,28 @@ private productsSub?:Subscription;
     this.productsSub =this.productService.fetchProducts().subscribe({
       next:(data) => {
         this.productList = data;
+        this.displayedProducts =[...data];
       },
       error:()=>{
-        this.showSnack('failed to load products.Please try again')
+        this.showSnack('Failed to load products. Please try again')
       }
     });
   }
   ngOnDestroy(){
-    console.log('products component destroyed and unsubscribe')
     this.productsSub?.unsubscribe()
+  }
+  updateList(){
+    const query = this.searchTerm.trim().toLowerCase();
+    const filtered = this.productList.filter(
+      (item)=>
+        item.title?.toLowerCase().includes(query) || item.category?.toLowerCase().includes(query)
+    );
+    this.displayedProducts = [... filtered].sort((a,b) => {
+      if (this.sortBy === 'lowToHigh') return a.price - b.price;
+        if(this.sortBy === 'highToLow') return b.price - a.price;
+        return 0;
+    
+    })
   }
 
   addToCart(item: Product) {
@@ -41,6 +57,6 @@ private productsSub?:Subscription;
   }
 
   private showSnack(msg: string) {
-    this.snackBar.open(msg, 'Close', { duration: 1500, horizontalPosition: 'right', verticalPosition: 'top' });
+    this.snackBar.open(msg, 'Close', { duration: 2000, horizontalPosition: 'right', verticalPosition: 'top' });
   }
 }

@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { CartService } from '../cart.service';
+import { Product } from '../models/product';
 
 @Component({
   selector: 'app-confirmation',
@@ -11,7 +12,7 @@ export class ConfirmationComponent implements OnInit {
   customerEmail = '';
   customerAddress = '';
   paymentMethod = '';
-  orderItems: any[] = [];
+  orderItems: Product[] = [];
   totalPrice = 0;
 
   constructor(private cartService: CartService) {}
@@ -23,10 +24,13 @@ export class ConfirmationComponent implements OnInit {
     this.customerAddress = state.address ?? '';
     this.paymentMethod = state.payment ?? '';
 
+
+    this.orderItems = state.orderItems ?? [];
+
+   this.calculateTotal();
     
-    this.orderItems = this.cartService.getCartItems().map(item =>({ ...item }));
-    this.calculateTotal();
-    this.cartService.clearCart();
+   this.cartService.clearCart();
+
 
   }
 
