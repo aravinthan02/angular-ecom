@@ -22,7 +22,7 @@ import { HomeComponent } from './home/home.component';
 import { FormComponent } from './form/form.component';
 import { ConfirmationComponent } from './confirmation/confirmation.component';
 import { CommonModule } from '@angular/common';
-import { CrudComponent } from './crud/crud.component';
+
 
 
 
@@ -45,7 +45,7 @@ import { CrudComponent } from './crud/crud.component';
     HomeComponent,
     FormComponent,
     ConfirmationComponent,
-    CrudComponent,
+``
 
 
   ],

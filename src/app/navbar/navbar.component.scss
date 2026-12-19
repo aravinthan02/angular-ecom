@@ -4,14 +4,14 @@
   padding: 0;
 }
 
-// Variables
+
 $primary-color: #0a0f1e;
 $accent-color: #4A90E2;
 $text-light: #ffffff;
 $text-muted: rgba(255, 255, 255, 0.7);
 $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
-// Animations
+
 @keyframes fadeInDown {
   from {
     opacity: 0;
@@ -72,7 +72,7 @@ $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
-// Logo
+
 .navbar-logo {
   display: flex;
   align-items: center;
@@ -103,7 +103,6 @@ $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
-// Navigation Menu
 .navbar-menu {
   display: flex;
   align-items: center;
@@ -133,7 +132,7 @@ $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
-// Navigation Links
+
 .nav-link {
   color: $text-muted;
   text-decoration: none;
@@ -188,7 +187,7 @@ $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
-// Hamburger Menu
+
 .hamburger {
   display: none;
   flex-direction: column;
@@ -251,7 +250,6 @@ $transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }
 
-// Accessibility
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.01ms !important;

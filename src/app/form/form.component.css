@@ -1,12 +1,24 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100dvh;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
 .form-container {
-  position: relative; /* important for back button positioning */
+  position: relative;
   max-width: 420px;
-  margin: 40px auto;
+  width: 100%;
+  margin: 130px auto 40px;
   padding: 25px;
   background: #fff;
   border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   font-family: 'Segoe UI', sans-serif;
+  border: 2px solid #2c3e50;
+  box-sizing: border-box;
 }
 
 h2 {
@@ -15,22 +27,42 @@ h2 {
   margin-bottom: 20px;
 }
 
-input, button {
+input,
+button {
   width: 100%;
   margin: 10px 0;
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 6px;
   font-size: 14px;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin: 0;
 }
 
 .gender {
   display: flex;
   justify-content: space-around;
+  align-items: center;
   margin: 10px 0;
 }
 
+.gender label {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
 .terms {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: 13px;
   margin: 10px 0;
 }
@@ -44,15 +76,9 @@ button[type="submit"] {
   transition: 0.3s;
 }
 
-button[type="submit"]:hover:enabled {
+button[type="submit"]:hover {
   background: #0056b3;
   border-color: #003f7f;
-}
-
-button[type="submit"]:disabled {
-  background: #aaa;
-  border-color: #888;
-  cursor: not-allowed;
 }
 
 .error {
@@ -61,13 +87,6 @@ button[type="submit"]:disabled {
   margin: -6px 0 8px;
 }
 
-.con {
-  height: 100%;
-  background: linear-gradient(180deg, #202020 0%, rgba(32, 32, 32, 0.2) 50%, #202020 100%),
-    url(https://images.pexels.com/photos/952670/pexels-photo-952670.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
-}
-
-/* Back button style */
 .back-btn {
   position: absolute;
   top: 15px;
@@ -78,7 +97,7 @@ button[type="submit"]:disabled {
   font-size: 14px;
   font-weight: bold;
   cursor: pointer;
-  width: auto; /* avoid full width */
+  width: auto;
   padding: 5px;
 }
 

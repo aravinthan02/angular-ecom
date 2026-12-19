@@ -11,7 +11,6 @@ import { HomeComponent } from './home/home.component';
 import { FormComponent } from './form/form.component';
 import { ConfirmationComponent } from './confirmation/confirmation.component';
 import { cartNotEmptyGuard } from './cart-not-empty.guard';
-import { CrudComponent } from './crud/crud.component';
 import { checkoutCompletedGuard } from './checkout-completed.guard';
 
 
@@ -27,7 +26,7 @@ const routes: Routes = [
   {path:'home',component:HomeComponent},
   {path:'form',component:FormComponent},
   {path:'confirmation',component:ConfirmationComponent,canActivate:[checkoutCompletedGuard]},
-  {path:'crud',component:CrudComponent},
+
 
 
 ];

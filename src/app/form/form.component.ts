@@ -1,6 +1,7 @@
 import { Component,OnInit,OnDestroy } from '@angular/core';
 import { Subscription } from 'rxjs';
 import { FormBuilder, Validators, AbstractControl, FormGroup } from '@angular/forms';
+import { MatSnackBar } from '@angular/material/snack-bar';
 
 
 
@@ -14,7 +15,7 @@ export class FormComponent implements OnInit,OnDestroy {
   form!: FormGroup;
   private valueChangesSub?:Subscription;
 
-  constructor(private fb: FormBuilder) {}
+  constructor(private fb: FormBuilder,private snackBar:MatSnackBar) {}
 
   ngOnInit() {
 
@@ -57,9 +58,11 @@ this.valueChangesSub?.unsubscribe();
              console.log(safeData);
              this.form.reset(undefined, { emitEvent:false});
              localStorage.removeItem('registerForm');
-            alert('Form Submitted Successfully ✅');
-             
-    }
+           this.snackBar.open('Form Submitted Successfully ✅','close',{
+              duration:2000,
+              horizontalPosition:'right',
+              verticalPosition:'top'
+            }) }
     else{
       this.form.markAllAsTouched()
     }
