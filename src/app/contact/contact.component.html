@@ -1,41 +1,27 @@
 <app-navbar></app-navbar>
-<style>
-  .con{height: 100%;
-        background: linear-gradient(180deg, #202020 0%, rgba(32, 32, 32, 0.2) 50%, #202020 100%),
-    
-        url(https://images.pexels.com/photos/952670/pexels-photo-952670.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
-      }
 
-</style>
-<div class="contact con">
-  <h2 class="contact-title g" style="color: aliceblue;">
-    𝙳𝚘 𝚢𝚘𝚞 𝚑𝚊𝚟𝚎 𝚊 𝚙𝚛𝚘𝚓𝚎𝚌𝚝? 𝙸 𝚠𝚘𝚞𝚕𝚍 𝚕𝚘𝚟𝚎 𝚝𝚘 𝚑𝚎𝚕𝚙.
+<div class="contact">
+  <h2 class="contact-title g">
+    Do you have a project?<br />
+    I would love to help.
   </h2>
+
   <div class="contact-form">
     <label for="name">
-      <span class="input-name">
-        Name:
-      </span>
-      <input type="text" name="name" id="name" class="name">
+      <span class="input-name">Name:</span>
+      <input type="text" name="name" id="name" class="name" placeholder="Enter your name" />
     </label>
+
     <label for="email">
-      <span class="input-name">
-        Email address:
-      </span>
-      <input type="text" name="email" id="email" class="email">
+      <span class="input-name">Email address:</span>
+      <input type="email" name="email" id="email" class="email" placeholder="Enter your email" />
     </label>
+
     <label for="project-info">
-      <span class="input-name">
-        Write Your Message Here:
-      </span>
-      <textarea name="project-info" id="project-info" class="project-info"></textarea>
+      <span class="input-name">Write Your Message Here:</span>
+      <textarea name="project-info" id="project-info" class="project-info" placeholder="Type your message..."></textarea>
     </label>
-    <button class="btn send-btn">
-      Send
-    </button>
+
+    <button type="button" class="btn send-btn">Send</button>
   </div>
 </div>
-
-
-<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="vbattalshn" data-description="Support me on Buy me a coffee!" data-message="" data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
-

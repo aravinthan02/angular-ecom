@@ -12,6 +12,10 @@ import { FormComponent } from './form/form.component';
 import { ConfirmationComponent } from './confirmation/confirmation.component';
 import { cartNotEmptyGuard } from './cart-not-empty.guard';
 import { checkoutCompletedGuard } from './checkout-completed.guard';
+import { Task1Component } from './task1/task1.component';
+import { Task2Component } from './task2/task2.component';
+import { Task3Component } from './task3/task3.component';
+
 
 
 const routes: Routes = [
@@ -26,6 +30,11 @@ const routes: Routes = [
   {path:'home',component:HomeComponent},
   {path:'form',component:FormComponent},
   {path:'confirmation',component:ConfirmationComponent,canActivate:[checkoutCompletedGuard]},
+  {path:'task1',component:Task1Component},
+  {path:'task2',component:Task2Component},
+  {path:'task3',component:Task3Component}
+
+
 
 
 

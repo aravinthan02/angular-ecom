@@ -22,6 +22,9 @@ import { HomeComponent } from './home/home.component';
 import { FormComponent } from './form/form.component';
 import { ConfirmationComponent } from './confirmation/confirmation.component';
 import { CommonModule } from '@angular/common';
+import { Task1Component } from './task1/task1.component';
+import { Task2Component } from './task2/task2.component';
+import { Task3Component } from './task3/task3.component';
 
 
 
@@ -45,7 +48,9 @@ import { CommonModule } from '@angular/common';
     HomeComponent,
     FormComponent,
     ConfirmationComponent,
-``
+    Task1Component,
+    Task2Component,
+    Task3Component,
 
 
   ],

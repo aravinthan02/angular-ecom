@@ -1,0 +1,29 @@
+<div class="controls">
+    <input type="text"
+    placeholder="Search by title or category..."
+    [(ngModel)]="searchTerm"
+    (ngModelChange)="updateList()">
+
+
+
+    <select [(ngModel)]="sortBy" (ngModelChange)="updateList()">
+        <option value="">Sory By Price</option>
+        <option value="lowToHigh">Price: low to high</option> 
+                <option value="highToLow">Price:high to low</option> 
+    </select>
+</div>
+
+<div class="card-container" *ngIf="displayedProducts.length > 0; else noProducts">
+    <div class="card" *ngFor="let item of displayedProducts">
+
+        <img [src]="item.image" [alt]="item.title">
+        <h3>{{item.title}}</h3>
+        <h3>{{item.category}}</h3>
+        <h3> $ {{item.price}}</h3>
+        
+    </div>
+</div>
+
+<ng-template #noProducts>
+    <p>No Products</p>
+</ng-template>

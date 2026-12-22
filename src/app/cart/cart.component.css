@@ -1,18 +1,15 @@
 
-
-/* Title */
 .cart-title {
   margin-bottom: 20px;
   font-weight: 700;
   color: #2c3e50;
 }
 
-/* Table images */
+
 table img {
   border-radius: 5px;
 }
 
-/* Footer layout */
 .cart-footer {
   display: flex;
   justify-content: space-between;
@@ -20,13 +17,13 @@ table img {
   margin-top: 20px;
 }
 
-/* Total */
+
 .cart-total {
   font-weight: bold;
   color: #2c3e50;
 }
 
-/* Back Button */
+
 .btn-back {
   display: inline-block;
   padding: 8px 16px;
@@ -50,7 +47,7 @@ table img {
   transform: scale(0.95);
 }
 
-/* Checkout Button */
+
 .checkout-btn {
   background: linear-gradient(135deg, #27ae60, #2ecc71);
   color: #fff;

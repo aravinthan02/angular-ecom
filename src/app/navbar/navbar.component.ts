@@ -55,7 +55,7 @@ export class NavbarComponent {
 
   @HostListener('window:resize')
   onResize(): void {
-    // Close mobile menu on desktop
+    
     if (window.innerWidth > 768 && this.isMobileMenuOpen) {
       this.closeMobileMenu();
     }

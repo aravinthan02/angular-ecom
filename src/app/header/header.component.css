@@ -1,4 +1,4 @@
-/* Navbar */
+
 header .navbar {
   min-height: 85px;
   padding: 0 25px;
@@ -7,7 +7,7 @@ header .navbar {
   position: relative;
 }
 
-/* Logo */
+
 header .navbar-brand {
   font-size: 1.6rem;
   font-weight: 700;
@@ -15,7 +15,7 @@ header .navbar-brand {
   letter-spacing: 1px;
 }
 
-/* Cart */
+
 .cart-link {
   text-decoration: none;
   color: white;
@@ -30,7 +30,7 @@ header .navbar-brand {
   margin-left: 3px;
 }
 
-/* Desktop */
+
 @media (min-width: 768px) {
 
   .cart-link {
@@ -46,7 +46,7 @@ header .navbar-brand {
   }
 }
 
-/* Mobile */
+
 @media (max-width: 767px) {
 
   .navbar-brand {

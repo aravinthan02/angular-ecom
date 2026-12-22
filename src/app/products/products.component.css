@@ -1,10 +1,10 @@
-/* Wrapper ensures back button fixed at top */
+
 .products-wrapper {
   position: relative;
   padding-top: 60px;
 }
 
-/* Back button */
+
 .back-btn {
   position: absolute;
   top: 15px;
@@ -25,12 +25,12 @@
   transform: scale(1.1) translateX(-3px);
 }
 
-/* Container */
+
 .container {
   max-width: 1200px;
 }
 
-/* Card styling */
+
 .card {
   border: 1px solid #e0e0e0;
   border-radius: 8px;
@@ -44,7 +44,7 @@
   box-shadow: 0 6px 15px rgba(0,0,0,0.15);
 }
 
-/* Product image */
+
 .product-img {
   height: 220px;
   object-fit: contain;
@@ -53,14 +53,13 @@
   border-bottom: 1px solid #eee;
 }
 
-/* Card body flex */
+
 .card-body {
   flex-grow: 1;
   display: flex;
   flex-direction: column;
 }
 
-/* Title, category, description, price, rating */
 .product-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; color: #333; }
 .product-category { font-size: 14px; font-weight: 500; color: #777; margin-bottom: 6px; }
 .product-description { font-size: 13px; color: #555; margin-bottom: 10px; flex-grow: 1; }
@@ -68,7 +67,7 @@
 .product-rating { font-size: 14px; margin-bottom: 10px; color: #f39c12; }
 .product-rating .text-muted { color: #888 !important; font-size: 13px; }
 
-/* Button */
+
 .btn-primary {
   background-color: #007bff;
   border: none;
